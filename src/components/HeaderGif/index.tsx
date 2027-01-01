@@ -16,7 +16,7 @@ export const HeaderGif = ({
   isButton = false,
 }: IHeaderGif) => {
   const { headerGif } = UseGetSizeForDevices();
-  const { isIpad, isIpadHorizontal, isMobile } = UseGetIsDevice();
+  const { isIpad, isMobile } = UseGetIsDevice();
   const headerWidth = isMobile || isIpad ? "100vw" : "80vw";
 
   return (
