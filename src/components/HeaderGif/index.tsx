@@ -21,17 +21,18 @@ export const HeaderGif = ({
 
   return (
     <VStack
-      marginTop={headerGif.gifMargin}
-      height="full"
-      paddingTop={headerGif.gifPadding}
+      w="full"
+      // marginTop={headerGif.gifMargin}
+      height="100vh"
+      // paddingTop={headerGif.gifPadding}
     >
       <Box
-        backgroundImage={`url(/Video.gif)`}
+        backgroundImage={`/bg.jpg`}
         backgroundSize="cover"
         backgroundPosition="center"
         backgroundRepeat="no-repeat"
-        width={headerWidth}
-        h={headerGif.gifSize}
+        width={"100vw"}
+        h={isMobile ? "40vh " : "100vh"}
       >
         <VStack
           spacing={10}
@@ -75,20 +76,21 @@ export const HeaderGif = ({
               {subtitle}
             </Text>
           )}
+
+          <br />
+
           {isButton && (
             <Button
+              marginTop={"500px"}
               color={"white"}
               backgroundColor={"#CDAF00"}
               size={"lg"}
               width={headerGif.gifButtonSize}
-              onClick={() =>
-                handleClick(
-                  "https://www.skiddle.com/whats-on/Sheffield/Kelham-Island-Museum/Seven-Hills-Tattoo-Convention-2026-Sheffield/42426880/",
-                )
-              }
+              p="10px"
+              onClick={() => handleClick("https://forms.gle/tnCPdg9YHNqXm3ea9")}
               _hover={{ bg: "#5B19D2" }}
             >
-              Buy Tickets
+              Apply Now!
             </Button>
           )}
         </VStack>
