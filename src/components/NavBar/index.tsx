@@ -28,14 +28,15 @@ export const NavBar = () => {
       p={4}
       color="white"
       position="fixed"
-      w={isIpad ? "full" : headerWidth}
+      w={"full"}
+      h="50px"
       zIndex={1000}
     >
       <Flex maxW="1200px" mx="auto" position="relative">
         <NavBarLogo />
       </Flex>
 
-      <Flex ml="auto" justifyContent={"flex-end"} mr={"10px"}>
+      {/* <Flex ml="auto" justifyContent={"flex-end"} mr={"10px"}>
         <HStack spacing={3} display={{ base: "none", md: "flex" }}>
           <Link fontWeight="semibold" href="/app/home">
             Home
@@ -106,7 +107,7 @@ export const NavBar = () => {
           _focus={{ boxShadow: "none" }}
         />
       </Flex>
-      <HamburgerMenu isOpen={isOpen} onClose={onClose} btnRef={btnRef} />
+      <HamburgerMenu isOpen={isOpen} onClose={onClose} btnRef={btnRef} /> */}
     </Box>
   );
 };
