@@ -20,12 +20,7 @@ export const HeaderGif = ({
   const headerWidth = isMobile || isIpad ? "100vw" : "80vw";
 
   return (
-    <VStack
-      w="full"
-      // marginTop={headerGif.gifMargin}
-      height="100vh"
-      // paddingTop={headerGif.gifPadding}
-    >
+    <VStack w="full" height="100vh">
       <Box
         backgroundImage={`/bg.jpg`}
         backgroundSize="cover"
